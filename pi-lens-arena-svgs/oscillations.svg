@@ -1,0 +1,2 @@
+<!-- Pi-Lens Arena · Physics · Oscillations -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" class="w-full h-full" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor"><line x1="14" y1="60" x2="108" y2="60" stroke-width="1.5"></line><line x1="14" y1="20" x2="14" y2="100" stroke-width="1.5"></line><path d="M14 60 C 22 22, 36 22, 44 60 S 66 98, 74 60 S 96 22, 104 60" stroke-width="2"></path><circle cx="44" cy="60" r="2" fill="currentColor"></circle><circle cx="74" cy="60" r="2" fill="currentColor"></circle></svg>
