@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & env
+*.log
+.env
+.env.local
+.env.*.local
+
+# Node / build artifacts (in case you add tooling later)
+node_modules/
+dist/
+build/
+.cache/
+
+# Misc
+Thumbs.db
